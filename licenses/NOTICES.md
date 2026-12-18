@@ -1,0 +1,19 @@
+# Media and font notices
+
+- Photographs in `photos/` are from Unsplash (https://unsplash.com/license),
+  fetched at build-setup time from the documented photo IDs and served
+  locally. The Dawn hero (`lake.jpg`) is the sourced alternate view
+  recorded for this task; `woods.jpg` is used for “Walking the Dolomites”.
+- Typefaces (Inter, Literata, Sora, Figtree) are the OFL-licensed
+  Fontsource variable packages named in `package.json`; their OFL texts
+  ship inside those packages under `node_modules` at build time and the
+  compiled fonts are bundled into the static export.
+- `icons/google-drive.svg`: “Google Drive” mark via gilbarbara/logos
+  (CC0-1.0, see `icons-credits.json` in this folder). Google Drive is a
+  trademark of Google; the mark labels the Google Drive sync row.
+- `acorn.png` is the project acorn artwork from the design archive.
+- Android navigation and format glyphs in `lib/icons.ts` are vector
+  path data carried over from the archived design references.
+- The Alpine background was generated for Save Offline. The Android
+  screenshots show a fictional library on an isolated emulator.
+- Lucide icons are distributed under the terms in Lucide.txt.
