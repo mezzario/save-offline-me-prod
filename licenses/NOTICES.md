@@ -23,4 +23,7 @@
 - Phone controls in `components/pocket/PhoneIcon.tsx` use AndroidX Compose
   Material Icons 1.7.8 (Google and Android Open Source Project contributors,
   Apache 2.0, see Apache-2.0.txt). Converted to SVG paths, including the
-  Android app’s combined 15-second skip icons and filled globe.
+  Android app’s combined 15-second skip icons. The filled globe and tag pair
+  use the app’s own vector drawables.
+- The phone Reader uses the Android app’s Atkinson Hyperlegible and OpenDyslexic
+  regular fonts. See AtkinsonHyperlegible-OFL.txt and OpenDyslexic-OFL.txt.
