@@ -16,12 +16,13 @@
   path data carried over from the archived design references.
 - The Alpine background was generated for Save Offline. The tour uses a fictional
   library captured on an isolated Android emulator and in the interactive phone.
-  The sharing example pairs the current article with the Android share sheet.
+  Reader, translation and playback examples pair the current phone controls
+  with captured Android content. The sharing example pairs the current article with the Android share sheet.
 - Lucide icons are distributed under the terms in Lucide.txt.
 - The opening book's lettering and ornament adapt the 1909 binding of
   Jack London's _Martin Eden_ (public domain in the United States).
   [Cover scan on Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Martin_Eden_(1909)_front_cover.png>).
-- Phone controls in `components/pocket/PhoneIcon.tsx` use AndroidX Compose
+- Phone controls in `components/pocket/PhoneIcon.tsx` and `FilterGlyph.tsx` use AndroidX Compose
   Material Icons 1.7.8 (Google and Android Open Source Project contributors,
   Apache 2.0, see Apache-2.0.txt). Converted to SVG paths, including the
   Android app’s combined 15-second skip icons. The filled globe and tag pair
