@@ -17,3 +17,6 @@
 - The Alpine background was generated for Save Offline. The Android
   screenshots show a fictional library on an isolated emulator.
 - Lucide icons are distributed under the terms in Lucide.txt.
+- The opening book's lettering and ornament adapt the 1909 binding of
+  Jack London's _Martin Eden_ (public domain in the United States).
+  [Cover scan on Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Martin_Eden_(1909)_front_cover.png>).
