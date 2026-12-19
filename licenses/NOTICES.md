@@ -14,8 +14,9 @@
 - `acorn.png` is the project acorn artwork from the transparent full-size brand master.
 - Android navigation and format glyphs in `lib/icons.ts` are vector
   path data carried over from the archived design references.
-- The Alpine background was generated for Save Offline. The Android
-  screenshots show a fictional library on an isolated emulator.
+- The Alpine background was generated for Save Offline. The tour uses a fictional
+  library captured on an isolated Android emulator and in the interactive phone.
+  The sharing example pairs the current article with the Android share sheet.
 - Lucide icons are distributed under the terms in Lucide.txt.
 - The opening book's lettering and ornament adapt the 1909 binding of
   Jack London's _Martin Eden_ (public domain in the United States).
