@@ -11,7 +11,7 @@
 - `icons/google-drive.svg`: “Google Drive” mark via gilbarbara/logos
   (CC0-1.0, see `icons-credits.json` in this folder). Google Drive is a
   trademark of Google; the mark labels the Google Drive sync row.
-- `acorn.png` is the project acorn artwork from the design archive.
+- `acorn.png` is the project acorn artwork from the transparent full-size brand master.
 - Android navigation and format glyphs in `lib/icons.ts` are vector
   path data carried over from the archived design references.
 - The Alpine background was generated for Save Offline. The Android
