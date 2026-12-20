@@ -1,6 +1,6 @@
 # Media and font notices
 
-- Photographs in `photos/` are from Unsplash (https://unsplash.com/license),
+- Web story photographs in `photos/` are from Unsplash (https://unsplash.com/license),
   fetched at build-setup time from the documented photo IDs and served
   locally. The Dawn hero (`lake.jpg`) is the sourced alternate view
   recorded for this task; `woods.jpg` is used for “Walking the Dolomites”.
@@ -29,3 +29,12 @@
   use the app’s own vector drawables.
 - The phone Reader uses the Android app’s Atkinson Hyperlegible and OpenDyslexic
   regular fonts. See AtkinsonHyperlegible-OFL.txt and OpenDyslexic-OFL.txt.
+- The phone’s PDF preview renders the opening pages of Satoshi Nakamoto’s
+  [Bitcoin white paper](https://bitcoin.org/bitcoin.pdf). Reader gives a short synopsis.
+- The book opens on Chapter I of Jack London’s [Martin Eden](https://www.gutenberg.org/ebooks/1056)
+  (public domain in the United States) and reuses the opening animation’s cover.
+- The illustrated Markdown index adapts [Awesome](https://github.com/sindresorhus/awesome)
+  by Sindre Sorhus and contributors, including the repository’s logo
+  ([CC0](https://github.com/sindresorhus/awesome/blob/main/license)).
+- Katsushika Hokusai’s [The Great Wave](https://www.metmuseum.org/art/collection/search/45434)
+  is a public-domain print from The Metropolitan Museum of Art, JP1847.
