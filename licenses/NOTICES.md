@@ -32,8 +32,8 @@
 - The phone’s PDF preview renders the opening pages of Satoshi Nakamoto’s
   [Bitcoin white paper](https://bitcoin.org/bitcoin.pdf). Reader includes its opening text through the first two paragraphs of section 2, with a French translation.
 - The book opens on Chapter I of Jack London’s [Martin Eden](https://www.gutenberg.org/ebooks/1056)
-  (public domain in the United States) and uses the opening animation’s cover in the list.
-  The chapter includes [the Kinneys’ frontispiece from the 1909 edition](<https://commons.wikimedia.org/wiki/File:Martin_Eden_(1909)_frontispiece.png>)
+  (public domain in the United States) and uses the same illustration in the library and chapter.
+  Both show [the Kinneys’ frontispiece from the 1909 edition](<https://commons.wikimedia.org/wiki/File:Martin_Eden_(1909)_frontispiece.png>)
   (public domain in the United States), served locally as WebP.
 - [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge/blob/master/README.md)
   by trimstray supplies the Markdown selection and its [opening illustration](https://github.com/trimstray/the-book-of-secret-knowledge/blob/master/static/img/the-book-of-secret-knowledge-preview.png).
