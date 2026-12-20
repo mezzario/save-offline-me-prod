@@ -32,7 +32,9 @@
 - The phone’s PDF preview renders the opening pages of Satoshi Nakamoto’s
   [Bitcoin white paper](https://bitcoin.org/bitcoin.pdf). Reader includes its opening text through the first two paragraphs of section 2, with a French translation.
 - The book opens on Chapter I of Jack London’s [Martin Eden](https://www.gutenberg.org/ebooks/1056)
-  (public domain in the United States) and reuses the opening animation’s cover.
+  (public domain in the United States) and uses the opening animation’s cover in the list.
+  The chapter includes [the Kinneys’ frontispiece from the 1909 edition](<https://commons.wikimedia.org/wiki/File:Martin_Eden_(1909)_frontispiece.png>)
+  (public domain in the United States), served locally as WebP.
 - [How to Contribute to Open Source](https://github.com/github/opensource.guide/blob/main/_articles/how-to-contribute.md)
   adapts the text and [illustration](https://github.com/github/opensource.guide/blob/main/assets/images/illos/contribute.svg)
   from GitHub and the Open Source Guides contributors under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
