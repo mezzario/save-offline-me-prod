@@ -35,9 +35,32 @@
   (public domain in the United States) and uses the opening animation’s cover in the list.
   The chapter includes [the Kinneys’ frontispiece from the 1909 edition](<https://commons.wikimedia.org/wiki/File:Martin_Eden_(1909)_frontispiece.png>)
   (public domain in the United States), served locally as WebP.
-- [How to Contribute to Open Source](https://github.com/github/opensource.guide/blob/main/_articles/how-to-contribute.md)
-  adapts the text and [illustration](https://github.com/github/opensource.guide/blob/main/assets/images/illos/contribute.svg)
-  from GitHub and the Open Source Guides contributors under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-  The demo rewrites and condenses the guide, adds a French translation and converts the image to JPEG.
+- [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge/blob/master/README.md)
+  by trimstray supplies the Markdown selection and its [opening illustration](https://github.com/trimstray/the-book-of-secret-knowledge/blob/master/static/img/the-book-of-secret-knowledge-preview.png).
+  The demo adapts selected entries, adds a French translation and serves the artwork locally as JPEG.
 - Katsushika Hokusai’s [The Great Wave](https://www.metmuseum.org/art/collection/search/45434)
   is a public-domain print from The Metropolitan Museum of Art, JP1847.
+
+## The Book of Secret Knowledge
+
+MIT License
+
+Copyright (c) 2017 trimstray
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
