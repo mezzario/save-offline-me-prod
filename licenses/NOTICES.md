@@ -30,11 +30,12 @@
 - The phone Reader uses the Android app’s Atkinson Hyperlegible and OpenDyslexic
   regular fonts. See AtkinsonHyperlegible-OFL.txt and OpenDyslexic-OFL.txt.
 - The phone’s PDF preview renders the opening pages of Satoshi Nakamoto’s
-  [Bitcoin white paper](https://bitcoin.org/bitcoin.pdf). Reader gives a short synopsis.
+  [Bitcoin white paper](https://bitcoin.org/bitcoin.pdf). Reader includes its opening text through the first two paragraphs of section 2, with a French translation.
 - The book opens on Chapter I of Jack London’s [Martin Eden](https://www.gutenberg.org/ebooks/1056)
   (public domain in the United States) and reuses the opening animation’s cover.
-- The illustrated Markdown index adapts [Awesome](https://github.com/sindresorhus/awesome)
-  by Sindre Sorhus and contributors, including the repository’s logo
-  ([CC0](https://github.com/sindresorhus/awesome/blob/main/license)).
+- [How to Contribute to Open Source](https://github.com/github/opensource.guide/blob/main/_articles/how-to-contribute.md)
+  adapts the text and [illustration](https://github.com/github/opensource.guide/blob/main/assets/images/illos/contribute.svg)
+  from GitHub and the Open Source Guides contributors under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  The demo rewrites and condenses the guide, adds a French translation and converts the image to JPEG.
 - Katsushika Hokusai’s [The Great Wave](https://www.metmuseum.org/art/collection/search/45434)
   is a public-domain print from The Metropolitan Museum of Art, JP1847.
